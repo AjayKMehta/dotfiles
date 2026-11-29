@@ -95,15 +95,15 @@
     "errorLens.enabled": false,
     "files.autoSave": "onFocusChange",
     "files.exclude": {
-        "**/.git": true,
-        "**/.svn": true,
-        "**/.hg": true,
-        "**/.jj": true,
-        "**/.DS_Store": true,
-        "**/Thumbs.db": true,
-        "**/.history/**": true,
+        "**/*.html": true,
         "**/*_cache": true,
-        "**/*.html": true
+        "**/.DS_Store": true,
+        "**/.git": true,
+        "**/.hg": true,
+        "**/.history/**": true,
+        "**/.jj": true,
+        "**/.svn": true,
+        "**/Thumbs.db": true
     },
     "files.trimTrailingWhitespace": true,
     "fontAwesomeAutocomplete.version": "6",
@@ -119,6 +119,18 @@
     "github.copilot.nextEditSuggestions.eagerness": "low",
     "github.copilot.nextEditSuggestions.enabled": false,
     "githubLocalActions.dockerDesktopPath": "C:/Program Files/Docker/Docker/Docker Desktop.exe",
+    "json.schemaDownload.trustedDomains": {
+        "https://developer.microsoft.com/json-schemas/": true,
+        "https://json-schema.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://models.dev": true,
+        "https://opencode.ai": true,
+        "https://raw.githubusercontent.com/devcontainers/spec/": true,
+        "https://raw.githubusercontent.com/microsoft/vscode/": true,
+        "https://schemastore.azurewebsites.net/": true,
+        "https://spec.openapis.org/": true,
+        "https://www.schemastore.org/": true
+    },
     "Lua.codeLens.enable": true,
     "Lua.hint.enable": true,
     "markdown-preview-enhanced.alwaysShowBacklinksInPreview": true,
@@ -182,11 +194,11 @@
     "workbench.iconTheme": "vscode-icons",
     "workbench.tree.renderIndentGuides": "always",
     "yaml.disableSchemaDetection": [
-        "**/.github/workflows/*.yml",
-        "**/.github/workflows/*.yaml",
-        "**/.gitea/workflows/*.yml",
-        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yaml",
         "**/.forgejo/workflows/*.yml",
-        "**/.forgejo/workflows/*.yaml"
+        "**/.gitea/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.github/workflows/*.yml"
     ]
 }
