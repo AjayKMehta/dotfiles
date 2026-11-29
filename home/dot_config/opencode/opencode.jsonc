@@ -1,0 +1,86 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "compaction": {
+    "auto": false
+  },
+
+  "shell": "pwsh",
+  "update": "notify",
+  "formatter": true,
+  "lsp": true,
+  "policies": [
+    {
+      "action": "provider.use",
+      "resource": "openai",
+      "effect": "deny"
+    },
+        {
+          "action": "provider.use",
+          "resource": "anthropic",
+          "effect": "deny"
+        }
+  ],
+  "permissions": [
+    {
+      "action": "edit",
+      "resource": "*",
+      "effect": "ask"
+    }
+  ],
+  "providers": {
+    "anthropic": {
+      "models": {},
+      "settings": {
+        "apiKey": "{env:ANTHROPIC_API_KEY}"
+      }
+    },
+    "openai": {
+      "models": {},
+      "settings": {
+        "apiKey": "{env:OPENAI_API_KEY}"
+      }
+    },
+    "ollama": {
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "name": "Ollama",
+      "compatibility": {
+        "supportsPromptCacheKey": true
+      },
+      "settings": {
+        "timeout": 600000,
+        "chunkTimeout": 30000,
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "batiai/gemma4-e2b:q4": {
+          "name": "gemma4",
+          "capabilities": {
+            "tools": true
+          }
+        },
+        "hf.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF:Q4_K_XL": {
+          "name": "DeepSeek-R1-0528-Qwen3-8B",
+          "capabilities": {
+            "tools": true
+          }
+        }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "tinyfish": {
+        "type": "remote",
+        "url": "https://agent.tinyfish.ai/mcp?source=tinyfish_cli&client=opencode&connect_attempt_id=6a006875-1d28-472a-8828-8bb99f2c816e",
+        "headers": {
+          "X-API-Key": "{env:TINYFISH_API_KEY}"
+        }
+      }
+    }
+  },
+  "plugins": [
+    "@cortexkit/opencode-magic-context@latest",
+    "superpowers@git+https://github.com/obra/superpowers.git",
+    "@dietrichgebert/ponytail"
+  ]
+}
