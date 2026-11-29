@@ -12,9 +12,9 @@
 		"windowBounds": {
 			"x": -5,
 			"y": 0,
-			"width": 850,
-			"height": 901,
-			"maximized": false
+			"width": 914,
+			"height": 933,
+			"maximized": true
 		},
 		"accessibility": false,
 		"disableRendererAccessibility": false,
@@ -80,5 +80,11 @@
 	"zotero_use_better_bibtex": false,
 	"zotero_api_key": "",
 	"zotero_data_dir": "",
-	"quarto_website_sync_editor": false
+	"quarto_website_sync_editor": false,
+	"fixed_plot_size": {
+		"enabled": false,
+		"width": 7,
+		"height": 5,
+		"units": "in"
+	}
 }
