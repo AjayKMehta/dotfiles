@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cortexkit/magic-context/master/assets/magic-context.schema.json",
+  "historian": {
+    "opencode": {
+      "model": "opencode-go/beam-free"
+    }
+  },
+  "dreamer": {
+    "opencode": {
+      "model": "opencode-go/beam-free"
+    }
+  }
+}
